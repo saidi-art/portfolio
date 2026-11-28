@@ -22,6 +22,7 @@ from Yacine's business websites.
 | `images/src/` | Original images, one per figure |
 | `images/*-<width>.{avif,webp,jpg}` | Generated 1×/2× variants. Do not edit by hand |
 | `tools/build_images.py` | Regenerates the variants (needs Pillow with AVIF support) |
+| `fonts/` | Self-hosted fonts and `fonts.css` (SIL Open Font License). No requests go to Google Fonts |
 | `favicon.svg` | Favicon |
 | `CNAME` | Custom domain for GitHub Pages. Do not delete |
 
@@ -86,6 +87,4 @@ URL together.
 
 - Waiting on Yacine: final renders, Beta/Gamma/Delta concepts, Alpha concept
   statement, site location, sequence lines and workflow log, the PDF and CV,
-  the portrait origin, and whether a French version is wanted.
-- Fonts load from Google Fonts with preconnect. Self-hosting them would remove
-  the third-party request if that matters for privacy.
+  the portrait origin.
