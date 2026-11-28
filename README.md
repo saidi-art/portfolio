@@ -18,6 +18,8 @@ from Yacine's business websites.
 |---|---|
 | `index.html` | Home: header, hero, Work index, Method, Site → Studio, Contact |
 | `alpha.html` | Alpha project page, and the template for Beta, Gamma and Delta (instructions in its head comment) |
+| `fr/index.html`, `fr/alpha.html` | French versions, generated from the English pages (see below) |
+| `practice.html` | The only place the business-site (Precision Services Immobiliers) address lives; every "Practice" link points here |
 | `css/site.css` | All styles. Design tokens at the top; project colours are set by the body class (`p-alpha`, `p-beta`, ...) |
 | `images/src/` | Original images, one per figure |
 | `images/*-<width>.{avif,webp,jpg}` | Generated 1×/2× variants. Do not edit by hand |
@@ -38,9 +40,27 @@ different crop does not move the layout. If the new image has different pixel
 dimensions, also update the `width`/`height` attributes on its `<img>` (they
 only reserve space; the aspect ratio is fixed by CSS).
 
+## French version
+
+`fr/` mirrors the English pages, with an EN / FR switch in the header and
+`hreflang` links between the pairs. The French copy is a **draft for Yacine's
+review**. Qualification titles in the facts list stay in their original
+English, and the site title "The Technical Poetic" is kept in English.
+
+When an English page changes, mirror the change in its French page by hand
+(same markup, French text). Asset paths in `fr/` start with `../`.
+
+## Business-site link
+
+The home pages carry a small "Practice / Activité" link under the email. It
+points to `practice.html`, which holds the address in one place. Until the
+Precision Services Immobiliers address is confirmed, that page says the
+address is to come; the steps to switch it to a redirect are in its head
+comment, marked `[URL pending]`.
+
 ## Adding Beta, Gamma or Delta
 
-Copy `alpha.html` to `beta.html` and follow the checklist in its head comment.
+Copy `alpha.html` to `beta.html` (and `fr/alpha.html` to `fr/beta.html`) and follow the checklist in its head comment.
 Then turn the matching row in `index.html`'s Work list from a `<div>` into an
 `<a class="project-row" href="beta.html">`, and turn the matching entries in the
 project nav and footer of the other project pages into links.
@@ -87,4 +107,5 @@ URL together.
 
 - Waiting on Yacine: final renders, Beta/Gamma/Delta concepts, Alpha concept
   statement, site location, sequence lines and workflow log, the PDF and CV,
-  the portrait origin.
+  the portrait origin, review of the French copy, and the business-site address
+  for `practice.html`.
