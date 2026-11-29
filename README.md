@@ -53,10 +53,8 @@ When an English page changes, mirror the change in its French page by hand
 ## Business-site link
 
 The home pages carry a small "Practice / Activité" link under the email. It
-points to `practice.html`, which holds the address in one place. Until the
-Precision Services Immobiliers address is confirmed, that page says the
-address is to come; the steps to switch it to a redirect are in its head
-comment, marked `[URL pending]`.
+points to `practice.html`, which holds the address in one place and
+redirects to https://precision.kubeai.info.
 
 ## Adding Beta, Gamma or Delta
 
