@@ -105,7 +105,9 @@ URL together.
 
 ## Open items
 
-- Waiting on Yacine: final renders, Beta/Gamma/Delta concepts, Alpha concept
-  statement, site location, sequence lines and workflow log, the PDF and CV,
-  the portrait origin, review of the French copy, and the business-site address
-  for `practice.html`.
+- Concept copy comes only from the v3 manifesto
+  (THE_TECHNICAL_POETIC_A_Manifesto_of_Synthesis), verbatim. Earlier drafts,
+  Portfolio.PDF and the Field Notebook are not sources for site copy.
+- Waiting on Yacine: final renders, site location, sequence lines and
+  workflow log, the PDF and CV,
+  the portrait origin, and review of the French copy.
